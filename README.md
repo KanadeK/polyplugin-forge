@@ -5,7 +5,7 @@
 [![CI](https://github.com/KanadeK/polyplugin-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/polyplugin-forge/actions/workflows/ci.yml)
 [![Security](https://github.com/KanadeK/polyplugin-forge/actions/workflows/security.yml/badge.svg)](https://github.com/KanadeK/polyplugin-forge/actions/workflows/security.yml)
 [![Release](https://img.shields.io/github/v/release/KanadeK/polyplugin-forge)](https://github.com/KanadeK/polyplugin-forge/releases/latest)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 One plugin description, four real targets, and evidence you can inspect before
 shipping.
@@ -366,4 +366,4 @@ repository. Generated templates remain ordinary npm-compatible Node projects.
 
 ## License
 
-[MIT](LICENSE) © KanadeK
+[MITNC-1.0](LICENSE) © KanadeK

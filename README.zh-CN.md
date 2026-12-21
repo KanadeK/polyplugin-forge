@@ -5,7 +5,7 @@
 [![CI](https://github.com/KanadeK/polyplugin-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/polyplugin-forge/actions/workflows/ci.yml)
 [![Security](https://github.com/KanadeK/polyplugin-forge/actions/workflows/security.yml/badge.svg)](https://github.com/KanadeK/polyplugin-forge/actions/workflows/security.yml)
 [![Release](https://img.shields.io/github/v/release/KanadeK/polyplugin-forge)](https://github.com/KanadeK/polyplugin-forge/releases/latest)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 一份插件描述，四种真实目标，发布前就能审计的证据。
 
@@ -325,4 +325,4 @@ tarball 和源码仓库分发；生成的模板仍是普通的 npm 兼容 Node �
 
 ## 许可证
 
-[MIT](LICENSE) © KanadeK
+[MITNC-1.0](LICENSE) © KanadeK
